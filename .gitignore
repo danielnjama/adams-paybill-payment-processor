@@ -1,0 +1,17 @@
+.env
+notes.txt
+venv
+*.zip
+*.sql
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+data.json
+db.sqlite3
+payments.log
+logs/*
+features.txt
+security-checklist.txt
+api-works.txt
+views.pyback

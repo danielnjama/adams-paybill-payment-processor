@@ -1,0 +1,9 @@
+django
+django-cors-headers
+djangorestframework
+python-decouple
+requests
+django-admin-rangefilter
+PyMySQL==1.1.1
+cryptography==45.0.6
+openpyxl
